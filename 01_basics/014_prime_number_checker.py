@@ -1,13 +1,13 @@
-# python program to check the prime number
+# Write python that takes an integer and checks whether it is a prime number or not.
 
-num = int(input("Enter a number: "))
+number = int(input("Enter your number: "))
 
-if num > 1:
-    for i in range(2, num):
-        if num % i == 0:
-            print(num, "is not a Prime Number")
+if number <= 1:
+    print(f"{number} is not a prime number")
+else:
+    for i in range(2, number):
+        if number % i == 0:
+            print(f"{number} is not a prime number")
             break
     else:
-        print(num, "is a Prime Number")
-else:
-    print(num, "is not a Prime Number")
+        print(f"{number} is a prime number")
